@@ -45,6 +45,9 @@ h2{font-family:"Cabinet";font-weight:700;font-size:clamp(24px,3.6vw,34px);letter
   margin:12px 0 0;max-width:24ch;text-wrap:balance;}
 .body p{font-size:16.5px;color:var(--ink);margin-top:18px;max-width:60ch;}
 .body p.soft{color:var(--n2);}
+.leadproof{font-size:clamp(18px,2.4vw,23px);line-height:1.5;max-width:30ch;}
+.leadproof b{font-weight:600;}
+.bignum{font-family:"Cabinet";font-weight:800;font-size:clamp(40px,7vw,66px);letter-spacing:-0.04em;color:var(--red);display:block;margin:6px 0 2px;line-height:1;}
 
 /* proof numbers */
 .proofgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:34px;}
@@ -79,7 +82,7 @@ h2{font-family:"Cabinet";font-weight:700;font-size:clamp(24px,3.6vw,34px);letter
 @media(max-width:560px){.srow{grid-template-columns:1fr;gap:6px;}}
 
 /* guarantee callout */
-.guar{margin-top:30px;background:var(--card);border-left:3px solid var(--red);padding:26px 28px;border-radius:0 6px 6px 0;}
+.guar{margin-top:26px;padding:0;}
 .guar h3{font-family:"Cabinet";font-weight:700;font-size:20px;margin:0 0 10px;letter-spacing:-0.02em;}
 .guar p{margin:0;color:var(--n2);font-size:15.5px;max-width:58ch;}
 
@@ -113,19 +116,14 @@ h2{font-family:"Cabinet";font-weight:700;font-size:clamp(24px,3.6vw,34px);letter
   <div class="microcopy">// no shared leads &middot; no retainer &middot; card-backed 30-day refund</div>
 </div>
 
-<!-- PROOF: hard numbers -->
+<!-- PROOF: left-aligned prose, number in the sentence -->
 <div class="col divide"><section class="body">
-  <span class="lab"><span class="d">/</span> Proof</span>
-  <div class="proofgrid">
-    <div class="pf"><div class="n"><span class="red">&pound;30k</span></div><div class="t">generated for PB Developments in their first 45 days with us.</div></div>
-    <div class="pf"><div class="n">45<span style="font-size:.5em"> days</span></div><div class="t">from switch-on to that figure. Not a twelve-month case study.</div></div>
-    <div class="pf"><div class="n">1</div><div class="t">installer per area. The enquiries come through their own ads, so there is no one to share them with.</div></div>
-  </div>
+  <p class="leadproof">One installer we run this for, PB Developments, generated<span class="bignum">&pound;30,000</span>in their first 45 days with us.</p>
+  <p class="soft" style="max-width:52ch;">Forty-five days from switch-on, not a twelve-month case study. And because the enquiries come through their own ads, there is one installer per area. Nobody to share them with.</p>
 </section></div>
 
 <!-- WHAT IT IS -->
 <div class="col divide"><section class="body">
-  <span class="lab"><span class="d">/</span> What this actually is</span>
   <h2>Not a lead company. A marketing engine you own.</h2>
   <p class="soft">Most installers we talk to are sick of buying shared leads that four or five other companies already rang. We do not do that, and we are not that.</p>
   <p>We build and run Facebook and Instagram ads in <b>your</b> company's name, in your area, on your number. When someone enquires, the system behind those ads replies in seconds, books the survey, and chases the quote until it is sitting on your calendar. Your team talks to the homeowner, exactly like always. We never speak to your customers and we never pretend to be you.</p>
@@ -139,7 +137,6 @@ h2{font-family:"Cabinet";font-weight:700;font-size:clamp(24px,3.6vw,34px);letter
 
 <!-- COMPARISON -->
 <div class="col divide"><section class="body">
-  <span class="lab"><span class="d">/</span> Versus the old way</span>
   <h2>The difference from buying leads.</h2>
   <div class="cmp">
     <div class="r"><div>Buying shared leads</div><div>Everstate</div></div>
@@ -155,7 +152,6 @@ h2{font-family:"Cabinet";font-weight:700;font-size:clamp(24px,3.6vw,34px);letter
 
 <!-- COMMERCIALS -->
 <div class="col divide"><section class="body">
-  <span class="lab"><span class="d">/</span> The commercials, plainly</span>
   <h2>Nothing that turns up later.</h2>
   <div class="spec">
     <div class="srow"><span class="fig">&pound;2,000</span><div><h4>To build the system</h4><p>Paid upfront on card. It covers building your ad account, the funnel and the automations that book the work.</p></div></div>
@@ -166,7 +162,6 @@ h2{font-family:"Cabinet";font-weight:700;font-size:clamp(24px,3.6vw,34px);letter
 
 <!-- GUARANTEE -->
 <div class="col divide"><section class="body">
-  <span class="lab"><span class="d">/</span> Your risk</span>
   <div class="guar">
     <h3>30 days, or your bank takes it back.</h3>
     <p>The &pound;2,000 is paid on card. If there is no real booked install on your board within 30 days, your bank refunds it as a chargeback. You do not have to trust me on that - you trust your own bank. And because we only earn on fitted, paid jobs, we do not get paid unless you are making money. Our incentive and yours are the same one.</p>
@@ -175,7 +170,6 @@ h2{font-family:"Cabinet";font-weight:700;font-size:clamp(24px,3.6vw,34px);letter
 
 <!-- FAQ -->
 <div class="col divide"><section class="body">
-  <span class="lab"><span class="d">/</span> Straight answers</span>
   <h2>The questions installers always ask.</h2>
   <div class="faq">
     <div class="qa"><h4>Do I have to do sales calls or be on camera?</h4><p>No. Your team talks to homeowners the way they already do. We build the engine and the system that books the jobs - you stay on the tools.</p></div>
@@ -188,7 +182,6 @@ h2{font-family:"Cabinet";font-weight:700;font-size:clamp(24px,3.6vw,34px);letter
 
 <!-- FINAL CTA -->
 <div class="col"><div class="final">
-  <span class="lab"><span class="d">/</span> Next step</span>
   <h2>See a real account, then decide.</h2>
   <p class="deck">A short call with Jacob. Live screen-share of a working ad account, the real numbers, and whether your area is still open. No slides, no pressure.</p>
   <div class="ctawrap"><a class="cta" href="#book">Book your call <span class="a">-&gt;</span></a></div>
